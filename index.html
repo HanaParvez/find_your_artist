@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Find Your Artist</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="confetti"></div>
+  <main class="container">
+    <header class="hero">
+      <h1>Find Your Artist</h1>
+      <p id="hero-sub">Pick Hindi or English, then answer 10 quick questions for a spot‑on artist match.</p>
+    </header>
+
+    <div class="lang-switch card" role="tablist" aria-label="Language segment switcher">
+      <div class="segmented">
+        <div class="seg-slider" id="seg-slider"></div>
+        <button id="seg-hindi" class="seg-btn active" role="tab" aria-selected="true">Hindi</button>
+        <button id="seg-english" class="seg-btn" role="tab" aria-selected="false">English</button>
+      </div>
+    </div>
+
+    <section id="quiz" class="card">
+      <div class="progress">
+        <div id="progress-text">Question 1 of 10</div>
+        <div class="bar"><div id="progress-bar"></div></div>
+      </div>
+      <div id="question-text" class="question">Loading…</div>
+      <div class="actions">
+        <button id="btn-yes" class="btn yes">Yes</button>
+        <button id="btn-no" class="btn no">No</button>
+        <button id="btn-any" class="btn any">Don't care</button>
+      </div>
+      
+    </section>
+
+    <section id="result" class="card hidden">
+      <h2>Your Match</h2>
+      <div class="result-body">
+        <div class="result-media">
+          <img id="artist-image" class="artist" alt="Artist photo" src="" referrerpolicy="no-referrer" />
+        </div>
+        <div class="result-text">
+          <div class="pill" id="lang-pill">Artist</div>
+          <h3 id="artist-name">Name</h3>
+          <p id="artist-desc" class="desc">Description</p>
+          <div class="notes">
+            <div><strong>Styles:</strong> <span id="artist-styles">—</span></div>
+            <div><strong>Traits:</strong> <span id="artist-traits">—</span></div>
+          </div>
+          <a id="listen-link" class="btn primary" href="#" target="_blank" rel="noopener">Listen now</a>
+          <button id="view-gallery" class="btn ghost" type="button">View gallery</button>
+          <div id="score-line" class="score-line"></div>
+          <div id="top-matches" class="top-matches"></div>
+        </div>
+      </div>
+      <div id="img-status" class="footnote" style="display:none"></div>
+      <div class="result-actions">
+        <button id="btn-see-events" class="btn any">See Events</button>
+        <button id="btn-book-event" class="btn any">Book Event</button>
+        <button id="btn-restart" class="btn ghost">Retake Quiz</button>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <small>For demo purposes. Not affiliated with listed artists. Images may be user-provided or from public sources.</small>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
